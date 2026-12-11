@@ -1,0 +1,25 @@
+{
+  "id": "chengguo",
+  "name": "橙果短剧",
+  "version": "1.0.2",
+  "description": "橙果短剧：Nuxt 直出 + AES-128 HLS，真人/AI短剧/AI漫剧/AI魔改/原创，分类/分页/加密搜索接口/选集播放",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "11.mbghlkyl.cc",
+    "chengguodj.com",
+    "api2.chengguodj.com",
+    "chengguo5.com",
+    "pic.tukqxb.cn",
+    "hls.ohjzmm.cn",
+    "tx-vv.doudou520.online",
+    "*.ohjzmm.cn",
+    "*.doudou520.online",
+    "*.tukqxb.cn"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://11.mbghlkyl.cc"
+}
